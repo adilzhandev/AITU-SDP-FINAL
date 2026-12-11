@@ -14,8 +14,8 @@ Final project for the *Software Design Patterns* course at Astana IT University.
 ![Interface](https://img.shields.io/badge/interface-console-black?style=flat-square&logo=gnometerminal&logoColor=white)
 ![Storage](https://img.shields.io/badge/storage-file%20snapshots-blue?style=flat-square)
 ![Tests](https://img.shields.io/badge/tests-13%20suites-brightgreen?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/adilzhandev/AITU-SDP-FINAL?style=flat-square)
-![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/AITU-SDP-FINAL?style=flat-square)
+![Last commit](https://img.shields.io/github/last-commit/adilzhandev/school-management-system?style=flat-square)
+![Code size](https://img.shields.io/github/languages/code-size/adilzhandev/school-management-system?style=flat-square)
 
 [Quick start](#-quick-start) •
 [Patterns](#-design-patterns) •
